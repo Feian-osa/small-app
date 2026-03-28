@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Mood Painter & Compliment Genie | Popup Compliments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Mood Painter & Compliment Genie ✨</h1>
+        <div class="subtitle">Hold Left Click - Paint with Magic Particles! 🖱️✨</div>
+        <div class="interactive-badge">
+            🖱️🔥 HOLD LEFT CLICK & DRAG to create continuous particle trails! Each mood has unique particle effects! 🔥🖱️
+        </div>
+
+        <div class="mood-selector">
+            <button class="mood-btn happy" data-mood="happy">😊 Happy</button>
+            <button class="mood-btn calm" data-mood="calm">🌊 Calm</button>
+            <button class="mood-btn angry" data-mood="angry">😤 Angry</button>
+            <button class="mood-btn energetic" data-mood="energetic">⚡ Energetic</button>
+            <button class="mood-btn sad" data-mood="sad">😢 Sad</button>
+            <button class="mood-btn excited" data-mood="excited">🎉 Excited</button>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="moodCanvas" width="900" height="500" style="width:100%; height:auto; max-width:900px; margin:0 auto;"></canvas>
+        </div>
+
+        <div class="particle-controls">
+            <button class="control-btn" id="clearParticlesBtn">🗑️ Clear All Particles</button>
+            <button class="control-btn" id="explodeParticlesBtn">💥 Explosion Effect</button>
+            <button class="control-btn" id="moreParticlesBtn">✨ More Particles</button>
+        </div>
+
+        <div class="compliment-box">
+            <div class="compliment-text" id="complimentText">
+                ✨ Click a mood to receive your personalized compliment! ✨
+            </div>
+            <button class="new-compliment-btn" id="newComplimentBtn">✨ New Compliment ✨</button>
+        </div>
+
+        <div class="share-section">
+            <button class="share-btn" id="shareTwitterBtn">🐦 Share on Twitter</button>
+            <button class="share-btn" id="shareLinkedInBtn">💼 Share on LinkedIn</button>
+            <div class="stats">
+                ⭐ Continuous Particle System | Hold & Drag to Paint | Popup Compliments | 60fps Animations ⭐
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Overlay -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-message" id="popupMessage">
+            <button class="popup-close" id="popupCloseBtn">×</button>
+            <div class="popup-emoji" id="popupEmoji">✨</div>
+            <div class="popup-text" id="popupText">Your compliment appears here!</div>
+            <div class="popup-subtext">✨ Keep spreading positivity! ✨</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
